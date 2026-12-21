@@ -37,8 +37,13 @@ and re-read when the files change, which is what `tls_check` exercises on port 9
 HTTP/2 is viltrum's own as well: HPACK, framing, flow control and the RFC 9113 limits on the same workers,
 requests through the same router, middleware and `Ctx` as HTTP/1.1.
 
-The entry is typed `experimental`: viltrum's first commit is from July 2026, so it is new work
-that has not proved itself in production yet, which is what that tier is for.
+The entry is proposed as `emerging`: since 2026-12-13 viltrum ships in V's standard library as
+`vlib/viltrum` ([vlang/v#34097](https://github.com/vlang/v/pull/34097), merged by V's author), so every V
+install carries it, and it has had commits there from people other than its author
+([vlang/v#34802](https://github.com/vlang/v/pull/34802)). It is released and documented
+([docs](https://github.com/Tuntii/viltrum/tree/main/docs)). We know of no public production deployment by
+a third party yet; if inclusion in the language's standard library is not enough for `emerging`, the
+entry stays `experimental`.
 
 ## Held connections
 
