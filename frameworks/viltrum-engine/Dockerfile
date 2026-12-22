@@ -9,8 +9,8 @@ RUN curl -fsSL -o /tmp/v.zip https://github.com/vlang/v/releases/download/0.5.2/
     unzip -q /tmp/v.zip -d /opt && rm /tmp/v.zip
 ENV PATH=/opt/v:$PATH
 
-# the first release with TlsOptions.own_stack
-ARG VILTRUM_REF=v2.16.0
+# TlsOptions.own_stack needs v2.16.0 or later
+ARG VILTRUM_REF=v2.16.3
 RUN git clone --depth 1 --branch ${VILTRUM_REF} https://github.com/Tuntii/viltrum /root/.vmodules/viltrum
 
 WORKDIR /app
