@@ -647,7 +647,7 @@ fn items_done(mut c viltrum.Ctx, arg u64) {
 			category: pq_text(res, i, 2)
 			price:    pq_int(res, i, 3)
 			quantity: pq_int(res, i, 4)
-			active:   unsafe { C.PQgetvalue(res, i, 5)[0] } == `t`
+			active:   unsafe { C.PQgetvalue(res, i, 5)[0] } == u8(`t`)
 			tags:     pq_text(res, i, 6)
 			rating:   Rating{
 				score: pq_int(res, i, 7)
