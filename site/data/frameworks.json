@@ -3557,7 +3557,7 @@
   },
   "vix": {
     "dir": "vix",
-    "description": "V web framework on its own viper HTTP/1.1 transport: trie router, middleware, hub WebSocket plugin, gzip, reusable response buffers and the vix.jsondoc JSON module. Tuned for json-comp, json and fortunes.",
+    "description": "V web framework on its own viper HTTP/1.1 transport: trie router, middleware, hub WebSocket plugin, gzip, reusable response buffers and the vix.jsondoc JSON module. Tuned for json-comp, json, fortunes, async and held connections.",
     "repo": "https://github.com/nunsez/vix",
     "type": "experimental",
     "engine": "viper",
