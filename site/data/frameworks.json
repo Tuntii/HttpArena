@@ -2383,6 +2383,20 @@
       "response": true
     }
   },
+  "plug-muro": {
+    "dir": "plug-muro",
+    "description": "Plug on the MuroPlug adapter without Phoenix. Routing through Plug.Router, Jason JSON encoding, response compression through MuroPlug, static files through Plug.Static, WebSocket echo through WebSock.",
+    "repo": "https://github.com/murolang/muro_plug",
+    "type": "experimental",
+    "engine": "MuroPlug",
+    "mode": "standard",
+    "completeness": {
+      "routing": true,
+      "middleware": true,
+      "request": true,
+      "response": true
+    }
+  },
   "pot-cobol": {
     "dir": "pot-cobol",
     "description": "An HTCPCP coffee pot in COBOL (GnuCOBOL 3.2) for the December Hackathon: one process per CPU, each with its own SO_REUSEPORT listener and epoll loop, every system call CALLed from COBOL into the C library.",
