@@ -10,11 +10,11 @@ RUN curl -fsSL -o /tmp/v.zip https://github.com/vlang/v/releases/download/0.5.3/
 ENV PATH=/opt/v:$PATH
 
 # TlsOptions.own_stack needs v2.16.0 or later
-ARG VILTRUM_REF=v2.20.2
+ARG VILTRUM_REF=v2.20.4
 RUN git clone --depth 1 --branch ${VILTRUM_REF} https://github.com/Tuntii/viltrum /root/.vmodules/viltrum
 
 WORKDIR /app
-COPY main.v pg.v grpc.v fortunes.html ./
+COPY main.v pg.v grpc.v turn.v turn.h fortunes.html ./
 # The image is built on the host that runs it, so the compiler may use all of its CPU's
 # instructions (BMI2 shifts, AVX2 copies), as other entries build with -march=native.
 RUN v -cc gcc -prod -cflags -march=native -o server .
